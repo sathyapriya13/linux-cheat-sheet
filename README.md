@@ -47,6 +47,18 @@ Ctrl+D   # logout
 history
 !!       # repeat last command
 
+#package management
+apt update
+apt upgrade
+apt install packagename
+apt remove packagename
+
+#process management
+ps aux
+kill PID
+kill -9 PID
+
+
 
 
 
