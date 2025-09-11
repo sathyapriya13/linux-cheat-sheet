@@ -1,68 +1,25 @@
 
 ```
-#file and directory
-pwd
-ls
-ls -l
-ls -a
-cd ..
-cd /path/to/dir
-mkdir dirname
-rm filename
-rm -r dirname
-cp file1 file2
-mv file1 file2
+#file system navigation
+pwd          # Show current directory
+ls           # List files in current directory
+ls -l        # List files with details
+ls -a        # List all files including hidden
+cd /path     # Change directory
+cd ..        # Move up one directory
 
-#file viewing and editing 
-cat filename
-less filename
-head filename
-tail filename
-nano filename
-
-#permissions
-ls -l
-chmod 755 filename
-chown user:group filename
-
-#system info
-uname -a
-hostname
-whoami
-date
-uptime
-df -h
-du -sh
-top
-#networking
-ping google.com
-ip addr show
-ssh user@host
-scp file user@host:/path
-
-#shortcuts
-Ctrl+C   # stop process
-Ctrl+Z   # pause process
-Ctrl+D   # logout
-history
-!!       # repeat last command
+#file & directory permissions
+chmod 755 file        # Change file permissions
+chown user:group file # Change file owner and group
 
 #package management
-apt update
-apt upgrade
-apt install packagename
-apt remove packagename
+apt update        # Update package list
+apt upgrade       # Upgrade installed packages
+apt install pkg   # Install a package
+dpkg -i package.deb # Install a .deb package
 
-#process management
-ps aux
-kill PID
-kill -9 PID
-
-
-
-
-
-
-
-
-
+#networking commands
+ifconfig        # Show network interfaces
+ping host       # Ping a host to check connectivity
+netstat -tulnp  # Show listening ports and connections
+traceroute host # Trace route to a host
